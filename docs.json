@@ -19,81 +19,177 @@
       {
         "group": "1. Начало работы",
         "pages": [
-          "getting-started/login",
+          "getting-started/data-transfer",
+          "getting-started/demo",
           "getting-started/first-run",
-          "getting-started/onboarding"
+          "getting-started/integration-questions",
+          "getting-started/login",
+          "getting-started/onboarding",
+          "getting-started/team-training"
         ]
       },
       {
         "group": "2. Машины",
         "pages": [
-          "vehicles/list",
+          "vehicles/archive",
           "vehicles/card",
-          "vehicles/statuses",
-          "vehicles/archive"
+          "vehicles/gps-mileage",
+          "vehicles/list",
+          "vehicles/statuses"
         ]
       },
       {
         "group": "3. Водители",
         "pages": [
-          "drivers/list",
           "drivers/card",
           "drivers/documents",
+          "drivers/list",
           "drivers/verification"
         ]
       },
       {
         "group": "4. Аренда",
         "pages": [
-          "rent/creation",
-          "rent/conditions",
-          "rent/modification",
+          "rent/buyout",
+          "rent/buyout-backdated",
+          "rent/buyout-conditions",
+          "rent/buyout-installment",
           "rent/completion",
-          "rent/deposits"
+          "rent/conditions",
+          "rent/creation",
+          "rent/deposits",
+          "rent/import",
+          "rent/modification",
+          "rent/refund",
+          "rent/reopen",
+          "rent/replace-vehicle",
+          "rent/schedule-view"
         ]
       },
       {
         "group": "5. Платежи",
         "pages": [
           "payments/accept",
+          "payments/journal",
           "payments/kaspi",
-          "payments/journal"
+          "payments/kaspi-cashiers",
+          "payments/shift-cash"
         ]
       },
       {
         "group": "6. Штрафы ПДД",
         "pages": [
-          "fines/list",
+          "fines/debt-settlement",
           "fines/driver-binding",
-          "fines/debt-settlement"
+          "fines/list"
         ]
       },
       {
         "group": "7. ТО и осмотры",
         "pages": [
-          "maintenance/schedule",
+          "maintenance/inspections",
           "maintenance/items",
           "maintenance/orders",
-          "maintenance/inspections"
+          "maintenance/schedule"
         ]
       },
       {
-        "group": "8. ИИ-ассистент",
+        "group": "8. Финансы",
         "pages": [
-          "assistant/overview",
-          "assistant/support-and-help"
+          "finance/accountant",
+          "finance/accounts",
+          "finance/categories",
+          "finance/leasing",
+          "finance/operations",
+          "finance/profit",
+          "finance/subscription"
         ]
       },
       {
-        "group": "9. Термины",
+        "group": "9. Аналитика",
+        "pages": [
+          "analytics/overview"
+        ]
+      },
+      {
+        "group": "10. Документы",
+        "pages": [
+          "documents/templates",
+          "documents/waybills"
+        ]
+      },
+      {
+        "group": "11. Сервисы",
+        "pages": [
+          "services/blacklist",
+          "services/marketplace",
+          "services/stock",
+          "services/sublease",
+          "services/telematics",
+          "services/tolls"
+        ]
+      },
+      {
+        "group": "12. Интеграции",
+        "pages": [
+          "integrations/yandex-autodebit",
+          "integrations/yandex-calendar",
+          "integrations/yandex-connect",
+          "integrations/yandex-fine-debit",
+          "integrations/yandex-hub",
+          "integrations/yandex-manual-debit",
+          "integrations/yandex-move-rents",
+          "integrations/yandex-multipark",
+          "integrations/yandex-rent-create",
+          "integrations/yandex-share",
+          "integrations/yandex-without-connection"
+        ]
+      },
+      {
+        "group": "13. Приложение водителя",
+        "pages": [
+          "driver-app/driver"
+        ]
+      },
+      {
+        "group": "14. Настройки",
+        "pages": [
+          "settings/notifications",
+          "settings/roles"
+        ]
+      },
+      {
+        "group": "15. Развитие парка",
+        "pages": [
+          "development/news",
+          "development/overview",
+          "development/points",
+          "development/tasks"
+        ]
+      },
+      {
+        "group": "16. Реферальная программа",
+        "pages": [
+          "referral/program"
+        ]
+      },
+      {
+        "group": "17. ИИ-поддержка",
+        "pages": [
+          "assistant/overview"
+        ]
+      },
+      {
+        "group": "18. Термины",
         "pages": [
           "glossary/terms"
         ]
       },
       {
-        "group": "10. Вопросы",
+        "group": "19. Вопросы",
         "pages": [
-          "qa/faq"
+          "qa/faq",
+          "qa/report-discrepancy"
         ]
       }
     ]
@@ -132,5 +228,15 @@
   },
   "icons": {
     "library": "lucide"
-  }
+  },
+  "redirects": [
+    {
+      "source": "/assistant/support-and-help",
+      "destination": "/assistant/overview#поддержка-и-справка"
+    },
+    {
+      "source": "/quickstart",
+      "destination": "/getting-started/login"
+    }
+  ]
 }
